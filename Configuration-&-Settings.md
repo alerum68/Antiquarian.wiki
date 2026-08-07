@@ -8,12 +8,8 @@ Scriptorium persists settings in a `.env` file located in the application root d
 
 | Variable | Description | Default / Example |
 | :--- | :--- | :--- |
-| `OPENAI_API_KEY` | OpenAI API key for transcription passes | `sk-...` |
-| `ANTHROPIC_API_KEY` | Anthropic API key (optional alternative) | `sk-ant-...` |
-| `GEMINI_API_KEY` | Google Gemini API key (optional alternative) | `AIza...` |
-| `LLM_PROVIDER` | Active AI provider (`openai`, `anthropic`, `gemini`, `local`) | `openai` |
-| `LLM_MODEL` | Specific model identifier | `gpt-4o`, `claude-3-5-sonnet-latest` |
-| `LOCAL_LLM_BASE_URL` | Base URL if using a local OpenAI-compatible endpoint | `http://localhost:11434/v1` |
+| `GEMINI_API_KEY` | Google Gemini API key for document transcription | `AIza...` |
+| `LLM_MODEL` | Specific Gemini model identifier | `gemini-1.5-pro`, `gemini-2.0-flash` |
 | `PROJECT_DIR` | Main directory for active project files | `C:\Genealogy\Projects` |
 | `DOWNLOADS_DIR` | Staging folder for downloaded raw image files | `C:\Genealogy\Downloads` |
 | `OUTPUT_DIR` | Target folder for exported GEDCOM files | `C:\Genealogy\Exports` |
