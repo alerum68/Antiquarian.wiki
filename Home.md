@@ -1,6 +1,6 @@
-# Scriptorium Documentation
+# Antiquarian Documentation
 
-Scriptorium is a desktop toolkit for genealogy research that extracts structured data from large historical record collections and turns them into GEDCOM family tree files.
+Antiquarian is a desktop toolkit for genealogy research that extracts structured data from large historical record collections and turns them into GEDCOM family tree files.
 
 It manages repetitive archival tasks:
 1. Downloading high-resolution document images and existing indexes (**Voyageur**).

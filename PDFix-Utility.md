@@ -14,7 +14,7 @@ PDFix is a document preparation utility designed to repair broken PDF files and 
 
 ## Usage
 
-1. Open the **PDFix** tab in Scriptorium.
+1. Open the **PDFix** tab in Antiquarian.
 2. Select an input PDF file or a folder of PDFs.
 3. Choose the target output directory and image format (`JPG` at 300 DPI recommended).
 4. Click **Extract Images**.

@@ -1,2 +1,2 @@
 ---
-*Scriptorium Documentation • [GitHub Repository](https://github.com/alerum68/Scriptorium)*
+*Antiquarian Documentation • [GitHub Repository](https://github.com/alerum68/Antiquarian)*

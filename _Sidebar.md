@@ -1,4 +1,4 @@
-### Scriptorium Wiki
+### Antiquarian Wiki
 - [[Home]]
 
 ### Getting Started

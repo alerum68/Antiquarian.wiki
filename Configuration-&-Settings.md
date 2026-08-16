@@ -1,6 +1,6 @@
 # Configuration & Settings
 
-Scriptorium persists settings in a `.env` file located in the application root directory. You can edit these settings through the **Global Settings** tab in the desktop application or by editing `.env` directly.
+Antiquarian persists settings in a `.env` file located in the application root directory. You can edit these settings through the **Global Settings** tab in the desktop application or by editing `.env` directly.
 
 ---
 

@@ -1,4 +1,4 @@
-# Getting Started with Scriptorium
+# Getting Started with Antiquarian
 
 ## System Requirements
 
@@ -13,8 +13,8 @@
 
 1. **Clone or Download the Repository**:
    ```bash
-   git clone https://github.com/alerum68/Scriptorium.git
-   cd Scriptorium
+   git clone https://github.com/alerum68/Antiquarian.git
+   cd Antiquarian
    ```
 
 2. **Set Up a Virtual Environment**:
@@ -35,14 +35,14 @@
 
 5. **Launch the Application**:
    ```bash
-   python Scriptorium.py
+   python Antiquarian.py
    ```
 
 ---
 
 ## First-Run Setup
 
-When Scriptorium opens, navigate to the **Global Settings** tab:
+When Antiquarian opens, navigate to the **Global Settings** tab:
 1. Enter your Google Gemini API key.
 2. Configure your working directories:
    - **Root Project Directory**: Where your project data and master databases live.

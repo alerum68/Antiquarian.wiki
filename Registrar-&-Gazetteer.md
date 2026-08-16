@@ -17,7 +17,7 @@ The Registrar and Gazetteer tools perform automated database cleanup and geograp
 Registrar scans your database for individuals who may have been entered multiple times under slight name variations, alternate spellings, or estimated birth dates.
 
 ### Using Registrar:
-1. Select the **Registrar** tab in Scriptorium.
+1. Select the **Registrar** tab in Antiquarian.
 2. Point to your `.rmtree` file.
 3. Configure matching thresholds:
    - **Name Match Sensitivity**: Strict, Moderate, or Fuzzy (Metaphone / Levenshtein).
